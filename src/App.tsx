@@ -1,9 +1,17 @@
+import Header from "./Components/Header";
+import Sidenav from "./Components/Sidenav";
+import Resumo from "./Pages/Resumo";
 import "./style/style.css";
 
 function App()
 {
   return <div>
-    <h1>Fintech</h1>
+    <Sidenav/>
+
+    <main>
+        <Header/>
+        <Resumo/>
+    </main>
   </div>
 
 }
