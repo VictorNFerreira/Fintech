@@ -1,12 +1,10 @@
 import React from "react";
-import { DataContext } from "../DataContext";
+import DateRange from "./DateRange";
 
 function Header()
 {
-    const context = React.useContext(DataContext)
-
     return <header>
-
+        <DateRange/>
     </header>
 
 }
