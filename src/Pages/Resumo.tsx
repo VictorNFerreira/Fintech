@@ -1,5 +1,5 @@
 import React from "react";
-import { DataContext } from "../DataContext";
+import {DataContext} from "../DataContext";
 
 function Resumo()
 {

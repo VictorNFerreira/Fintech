@@ -1,6 +1,109 @@
+html
+{
+    --cor-1: #443322;
+    --cor-2: #665533;
+    --cor-3: #eeeadd;
+    --cor-4: #f7f8f5;
+    --cor-5: #ffffff;
+
+    --gap-1: 10px;
+    --gap-2: 20px;
+
+}
+
 body
 {
+    margin: 0px;
     font-family: sans-serif;
-    font-size: 1.5rem;
+    color: var(--cor-2);
+    background: var(--cor-4);
+
+}
+
+h1, h2, h3
+{
+    margin: 0px;
+    font-weight: bold;
+
+}
+
+ul
+{
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+
+}
+
+button
+{
+    font-family: sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+
+}
+
+.mb
+{
+    margin-bottom: var(--gap-2);
+
+}
+
+.bg-1
+{
+    background: var(--cor-1);
+
+}
+
+.bg-2
+{
+    background: var(--cor-2);
+
+}
+
+.bg-3
+{
+    background: var(--cor-3);
+
+}
+
+.bg-4
+{
+    background: var(--cor-4);
+
+}
+
+.bg-5
+{
+    background: var(--cor-5);
+
+}
+
+.box
+{
+    padding: var(--gap-2);
+    border-radius: var(--gap-2);
+    background: var(--cor-5);
+
+}
+
+.container
+{
+    display: grid;
+    padding: var(--gap-2);
+    gap: var(--gap-2);
+
+}
+
+.flex
+{
+    display: flex;
+    gap: var(--gap-2);
+
+}
+
+.flex > *
+{
+    flex: 1;
 
 }
