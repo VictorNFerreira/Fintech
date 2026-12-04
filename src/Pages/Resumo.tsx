@@ -5,9 +5,31 @@ function Resumo()
 {
     const context = React.useContext(DataContext);
 
-    return <div>
+    if(!context?.data)
+        return null;
 
-    </div>
+    return <section>
+        <div className="resumo flex mb">
+            <div className="box">
+                <h2>Vendas</h2>
+                <span>{context?.data.filter(venda => venda.status != "falha").reduce((acc, venda) => acc + venda.preco, 0).toLocaleString("pt-BR", {style: "currency", currency: "BRL"})}</span>
+            </div>
+
+            <div className="box">
+                <h2>Recebido</h2>
+                <span>{context?.data.filter(venda => venda.status == "pago").reduce((acc, venda) => acc + venda.preco, 0).toLocaleString("pt-BR", {style: "currency", currency: "BRL"})}</span>
+            </div>
+
+            <div className="box">
+                <h2>Processando</h2>
+                <span>{context?.data.filter(venda => venda.status == "processando").reduce((acc, venda) => acc + venda.preco, 0).toLocaleString("pt-BR", {style: "currency", currency: "BRL"})}</span>
+            </div>
+        </div>
+
+        <div className="box">
+
+        </div>
+    </section>
 
 }
 

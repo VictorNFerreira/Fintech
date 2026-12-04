@@ -107,3 +107,18 @@ button
     flex: 1;
 
 }
+
+.resumo
+{
+    font-size: 1.5rem;
+    font-weight: bold;
+
+}
+
+.resumo h2
+{
+    margin-bottom: var(--gap-1);
+    font-size: 1.5rem;
+    color: var(--cor-1);
+
+}
