@@ -87,14 +87,6 @@ button
 
 }
 
-.container
-{
-    display: grid;
-    padding: var(--gap-2);
-    gap: var(--gap-2);
-
-}
-
 .flex
 {
     display: flex;
@@ -105,6 +97,15 @@ button
 .flex > *
 {
     flex: 1;
+
+}
+
+.container
+{
+    display: grid;
+    grid-template-columns: 240px auto;
+    padding: var(--gap-2);
+    gap: var(--gap-2);
 
 }
 
