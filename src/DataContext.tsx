@@ -1,7 +1,7 @@
 import React from "react";
 import useFetch from "./Hooks/useFetch";
 
-type Venda =
+export type Venda =
 {
     id: string,
     nome: string,

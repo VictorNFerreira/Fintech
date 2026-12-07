@@ -26,7 +26,7 @@ function Resumo()
             </div>
         </div>
 
-        <div className="box">
+        <div className="box mb">
 
         </div>
     </section>

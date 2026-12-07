@@ -20,7 +20,7 @@ body
 
 }
 
-h1, h2, h3
+h1, h2, h3, p
 {
     margin: 0px;
     font-weight: bold;
@@ -120,5 +120,28 @@ button
     margin-bottom: var(--gap-1);
     font-size: 1.5rem;
     color: var(--cor-1);
+
+}
+
+.venda
+{
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    margin-bottom: var(--gap-1);
+    align-items: center;
+    gap: var(--gap-2);
+
+}
+
+.venda a
+{
+    text-decoration: none;
+    color: inherit;
+
+}
+
+.venda span
+{
+    justify-self: end;
 
 }
