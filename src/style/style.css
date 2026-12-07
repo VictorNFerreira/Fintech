@@ -27,6 +27,12 @@ h1, h2, h3, p
 
 }
 
+a
+{
+    text-decoration: none;
+
+}
+
 ul
 {
     padding: 0px;
@@ -45,37 +51,37 @@ button
 
 .mb
 {
-    margin-bottom: var(--gap-2);
+    margin-bottom: var(--gap-2) !important;
 
 }
 
 .bg-1
 {
-    background: var(--cor-1);
+    background: var(--cor-1) !important;
 
 }
 
 .bg-2
 {
-    background: var(--cor-2);
+    background: var(--cor-2) !important;
 
 }
 
 .bg-3
 {
-    background: var(--cor-3);
+    background: var(--cor-3) !important;
 
 }
 
 .bg-4
 {
-    background: var(--cor-4);
+    background: var(--cor-4) !important;
 
 }
 
 .bg-5
 {
-    background: var(--cor-5);
+    background: var(--cor-5) !important;
 
 }
 
@@ -109,6 +115,49 @@ button
 
 }
 
+.sidenav li
+{
+    display: flex;
+    align-items: center;
+    gap: var(--gap-1);
+
+}
+
+.sidenav li span
+{
+    display: flex;
+    width: 32px;
+    height: 32px;
+    justify-content: center;
+    align-items: center;
+    background: var(--cor-4);
+    border-radius: var(--gap-2);
+
+}
+
+.sidenav li:hover span
+{
+    background: var(--cor-3);
+
+}
+
+.sidenav li a
+{
+    flex: 1;
+    padding: var(--gap-1) 0px;
+    font-size: 1.125rem;
+    color: var(--cor-1);
+
+}
+
+.daterange
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap-2);
+
+}
+
 .resumo
 {
     font-size: 1.5rem;
@@ -136,7 +185,6 @@ button
 
 .venda a
 {
-    text-decoration: none;
     color: inherit;
 
 }
