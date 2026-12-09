@@ -6,6 +6,7 @@ import webhooks from "../../assets/icons/webhooks.svg";
 import configuracoes from "../../assets/icons/configuracoes.svg";
 import contato from "../../assets/icons/contato.svg";
 import sair from "../../assets/icons/sair.svg";
+import {NavLink} from "react-router-dom";
 
 function Sidenav()
 {
@@ -13,8 +14,8 @@ function Sidenav()
         <FintechSVG title="Fintech"/>
 
         <ul>
-            <li><span><img src={resumo}/></span><a href="">Resumo</a></li>
-            <li><span><img src={vendas}/></span><a href="">Vendas</a></li>
+            <li><span><img src={resumo}/></span><NavLink to="/">Resumo</NavLink></li>
+            <li><span><img src={vendas}/></span><NavLink to="/vendas">Vendas</NavLink></li>
             <li><span><img src={webhooks}/></span><a href="">WebHooks</a></li>
             <li><span><img src={configuracoes}/></span><a href="">Configurações</a></li>
             <li><span><img src={contato}/></span><a href="">Contato</a></li>
