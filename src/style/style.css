@@ -194,3 +194,13 @@ button
     justify-self: end;
 
 }
+
+@keyframes spin
+{
+    to
+    {
+        rotate: 360deg;
+
+    }
+
+}
