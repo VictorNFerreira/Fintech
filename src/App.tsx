@@ -9,7 +9,7 @@ import "./style/style.css";
 
 function App()
 {
-	return <BrowserRouter>
+	return <BrowserRouter basename="/Fintech">
 		<DataProvider>
 			<div className="container">
 				<Sidenav/>
