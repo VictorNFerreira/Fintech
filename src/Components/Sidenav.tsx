@@ -1,4 +1,3 @@
-import React from "react";
 import FintechSVG from "../../assets/FintechSVG";
 import resumo from "../../assets/icons/resumo.svg";
 import vendas from "../../assets/icons/vendas.svg";

@@ -1,4 +1,3 @@
-import React from "react";
 import MesButton from "./MesButton";
 
 function Meses()

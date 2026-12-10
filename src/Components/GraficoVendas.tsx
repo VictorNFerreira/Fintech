@@ -1,4 +1,3 @@
-import React from "react";
 import type {Venda} from "../DataContext";
 import { CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 

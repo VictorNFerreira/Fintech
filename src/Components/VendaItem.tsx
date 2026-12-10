@@ -1,4 +1,3 @@
-import React from "react";
 import type {Venda} from "../DataContext";
 import {NavLink} from "react-router-dom";
 
