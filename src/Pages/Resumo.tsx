@@ -1,5 +1,6 @@
 import React from "react";
 import {DataContext} from "../DataContext";
+import GraficoVendas from "../Components/GraficoVendas";
 
 function Resumo()
 {
@@ -27,7 +28,7 @@ function Resumo()
         </div>
 
         <div className="box mb">
-
+            <GraficoVendas data={context?.data}/>
         </div>
     </section>
 
