@@ -1,10 +1,16 @@
 import React from "react";
 import {DataContext} from "../DataContext";
 import GraficoVendas from "../Components/GraficoVendas";
+import Loading from "../Components/Loading";
 
 function Resumo()
 {
     const context = React.useContext(DataContext);
+
+    if(context?.loading == true)
+        return <section>
+            <Loading/>
+        </section>
 
     if(!context?.data)
         return null;
