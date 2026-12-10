@@ -196,6 +196,82 @@ button
 
 }
 
+@media(max-width: 1000px)
+{
+    .resumo
+    {
+        flex-direction: column;
+
+    }
+
+    .daterange
+    {
+        grid-template-columns: 1fr;
+
+    }
+
+    .daterange *:last-child
+    {
+        grid-row: 1;
+
+    }
+
+}
+
+@media(max-width: 750px)
+{
+    html
+    {
+        --gap-1: 8px;
+        --gap-2: 12px;
+
+    }
+
+    .container
+    {
+        grid-template-columns: 1fr;
+
+    }
+
+    .flex
+    {
+        flex-direction: column;
+
+    }
+
+    .sidenav ul
+    {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .sidenav li a
+    {
+        font-size: 0.875rem;
+
+    }
+
+    .venda
+    {
+        grid-template-columns: 1fr;
+
+    }
+
+    .venda span
+    {
+        justify-self: start;
+
+    }
+
+    .id
+    {
+        font-size: 0.875rem;
+
+    }
+
+}
+
 @keyframes spin
 {
     to

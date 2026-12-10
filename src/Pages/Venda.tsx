@@ -20,7 +20,7 @@ function Venda()
         return null;
 
     return <section>
-        <div className="box mb">ID: {data.id}</div>
+        <div className="id box mb">ID: {data.id}</div>
         <div className="box mb">Nome: {data.nome}</div>
         <div className="box mb">Preço: {data.preco.toLocaleString("pt-BR", {style: "currency", currency: "BRL"})}</div>
         <div className="box mb" style={{textTransform: "capitalize"}}>Status: {data.status}</div>
