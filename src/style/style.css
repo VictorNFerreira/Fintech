@@ -145,6 +145,7 @@ button
 {
     flex: 1;
     padding: var(--gap-1) 0px;
+    margin: 4px 0px;
     font-size: 1.125rem;
     color: var(--cor-1);
 
